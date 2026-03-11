@@ -4,4 +4,4 @@
 
 > You see `example.json` in this directory. This is an experimental file.
 
-> Check idea [here](https://github.com/bulatik205/todo-list)
+> Check idea [here](https://github.com/bulatik205/todo-list/tree/polygon)
