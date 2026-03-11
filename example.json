@@ -1,0 +1,11 @@
+{
+    "name": "Булат",
+    "age": 15,
+    "hobby": "IT",
+    "channel": "https://t.me/wtfisphp",
+    "direction": {
+        "frontend": "SCSS, HTML, JS",
+        "backend": "PHP, MySQL",
+        "bots": "telegram bot api"
+    }
+}
